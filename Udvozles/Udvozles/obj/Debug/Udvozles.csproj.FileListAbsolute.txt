@@ -1,0 +1,8 @@
+C:\Users\Kopasz.Bela\source\repos\Udvozles\Udvozles\bin\Debug\Udvozles.exe.config
+C:\Users\Kopasz.Bela\source\repos\Udvozles\Udvozles\bin\Debug\Udvozles.exe
+C:\Users\Kopasz.Bela\source\repos\Udvozles\Udvozles\bin\Debug\Udvozles.pdb
+C:\Users\Kopasz.Bela\source\repos\Udvozles\Udvozles\obj\Debug\Udvozles.csproj.AssemblyReference.cache
+C:\Users\Kopasz.Bela\source\repos\Udvozles\Udvozles\obj\Debug\Udvozles.csproj.SuggestedBindingRedirects.cache
+C:\Users\Kopasz.Bela\source\repos\Udvozles\Udvozles\obj\Debug\Udvozles.csproj.CoreCompileInputs.cache
+C:\Users\Kopasz.Bela\source\repos\Udvozles\Udvozles\obj\Debug\Udvozles.exe
+C:\Users\Kopasz.Bela\source\repos\Udvozles\Udvozles\obj\Debug\Udvozles.pdb
